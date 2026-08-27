@@ -1,0 +1,23 @@
+{
+  "name": "Exclusive Car Care",
+  "short_name": "Exclusive",
+  "description": "Premium PPF, ceramic coating, wraps and detailing in Limassol, Cyprus.",
+  "start_url": "/en/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0A0C",
+  "theme_color": "#0B0A0C",
+  "icons": [
+    {
+      "src": "/assets/img/logo/mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/logo/logo-source.jpg",
+      "sizes": "150x150",
+      "type": "image/jpeg"
+    }
+  ]
+}
